@@ -1,0 +1,6 @@
+{
+  "resolution": "960x672",
+  "graphics_filter": "upscaled",
+  "display_mode": "windowed",
+  "vsync": true
+}

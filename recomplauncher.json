@@ -1,0 +1,26 @@
+{
+  "collection": "Sonic the Hedgehog (1991) - Static Recompilation",
+  "games": [
+    {
+      "id": "SONIC1",
+      "title": "Sonic the Hedgehog (1991)",
+      "platform": "Sega Genesis / Mega Drive",
+      "exe": "Sonic1_Recomp.exe",
+      "launcher": "Sonic1_Launcher.exe",
+      "autobuilder": "Sonic1_AutoBuilder.exe",
+      "rom": "rom/sonic1.bin"
+    }
+  ],
+  "paths": {
+    "sonic1_rom": "rom/sonic1.bin"
+  },
+  "settings": {
+    "resolution": "auto",
+    "res_scale": 2,
+    "texture_filter": "upscaled_2x",
+    "fullscreen": false,
+    "aspect_mode": "4:3",
+    "controller_type": "auto",
+    "rumble": false
+  }
+}

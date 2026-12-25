@@ -1,0 +1,9 @@
+rom/*.bin
+rom/*.md
+rom/*.gen
+states/
+build/
+*.exe
+*.bmp
+*.png
+
