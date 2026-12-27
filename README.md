@@ -9,19 +9,22 @@ Native C++20 / SDL3 static recompilation of *Sonic the Hedgehog* (Sega Genesis /
 
 ## Supported ROM (Required)
 
-You must provide your own legally obtained, unheadered **REV00** ROM dump. Using REV01 (Rev A) or a headered/interleaved dump (such as `.smd`) will cause a black screen on launch.
+The prebuilt `Sonic1_Recomp.exe` binary is currently lifted against the **Sonic Genesis (Release 2)** (`S1GenGen2.BIN`) dump. Supplying an unpatched retail revision with the prebuilt binary will cause an instruction offset mismatch and black screen on launch.
 
-* **No-Intro Title:** `Sonic The Hedgehog (USA, Europe)` *(also labeled `Sonic the Hedgehog (W) (REV00)`)*
+* **Internal Header Title:** `SONIC GENESIS (GENESIS) (RELEASE 2)`
 * **Format:** Raw unheadered binary (`.bin` / `.md`, **512 KB / 524,288 bytes**)
-* **CRC32:** `F9394E97`
-* **MD5:** `1BC674BE034E43C96B86487AC69D9293`
-* **SHA-1:** `6DDB7DE1E17E7F6CDB88927BD906352030DAA194`
+* **CRC32:** `A6D1D3C7`
+* **MD5:** `DF0C2F64D4F55D5C5EE9267F9DFDD42D`
+* **SHA-1:** `BF4B6ACD1D8937C37C70341DB80105CDA5B6B987`
 
-You can verify your ROM hash on Windows in PowerShell before building:
+You can verify your ROM hash on Windows in PowerShell before launching:
 ```powershell
 Get-FileHash .\sonic1.bin -Algorithm SHA1
 ```
 
+> **Notes:**
+> * If you own a standard **REV00** dump, you will need to apply the **Gen2 (Sonic Genesis Release 2)** patch to it so the hash matches above.
+> * Native support for base retail **REV00** and **REV01 (Rev A)** versions will come at a later date.
 ## Controls & Hotkeys
 - **Movement**: Arrow Keys / WASD / D-Pad / Left Analog Stick
 - **Jump**: Z / X / C / Space / Gamepad A (Xbox) or Cross (PlayStation)
