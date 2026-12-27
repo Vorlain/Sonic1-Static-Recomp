@@ -1,63 +1,26 @@
-﻿{
-  "$schema": "https://recomplauncher.com/schema/recomplauncher.json",
-  "format": 1,
-  "repo": "Vorlain/Sonic1-Static-Recomp",
-  "inputs": [
+{
+  "collection": "Sonic the Hedgehog (1991) - Static Recompilation",
+  "games": [
     {
-      "id": "game",
-      "role": "game",
-      "label": "Your copy of Sonic the Hedgehog (1991) for Sega Genesis / Mega Drive (.bin, .md, or .gen).",
-      "formats": [{ "type": "file", "extensions": ["bin", "md", "gen"] }],
-      "dest": "{install}/rom/sonic1.bin"
+      "id": "SONIC1",
+      "title": "Sonic the Hedgehog (1991)",
+      "platform": "Sega Genesis / Mega Drive",
+      "exe": "Sonic1_Recomp.exe",
+      "launcher": "Sonic1_Launcher.exe",
+      "autobuilder": "Sonic1_AutoBuilder.exe",
+      "rom": "rom/sonic1.bin"
     }
   ],
-  "start": {
-    "program": ["Sonic1_Recomp.exe"],
-    "args": []
+  "paths": {
+    "sonic1_rom": "rom/sonic1.bin"
   },
-  "saves": ["{install}/states"],
-  "settings": [
-    {
-      "id": "filter",
-      "label": "Graphics filter",
-      "help": "Upscaled 2x smooths diagonal pixel art edges. Native renders crisp original 320x224 Genesis pixels.",
-      "choices": [
-        { "label": "Upscaled 2x Smooth", "args": ["--upscaled"] },
-        { "label": "Native 320x224 Crisp", "args": ["--native"] }
-      ]
-    },
-    {
-      "id": "window",
-      "label": "Window",
-      "help": "Fullscreen fills your screen while keeping the authentic 4:3 picture centered. Windowed uses Window size.",
-      "choices": [
-        { "label": "Windowed", "args": [] },
-        { "label": "Fullscreen", "args": ["--fullscreen"] }
-      ]
-    },
-    {
-      "id": "window_size",
-      "label": "Window size",
-      "help": "The size of the game's window in Windowed mode.",
-      "choices": [
-        { "label": "960 x 672 (3x)", "args": ["--res=960x672"] },
-        { "label": "1280 x 896 (4x)", "args": ["--res=1280x896"] },
-        { "label": "1600 x 1120 (5x)", "args": ["--res=1600x1120"] },
-        { "label": "1920 x 1080", "args": ["--res=1920x1080"] }
-      ]
-    }
-  ],
-  "defaults": {
-    "filter": "Upscaled 2x Smooth",
-    "window": "Windowed",
-    "window_size": "960 x 672 (3x)"
-  },
-  "actions": [
-    {
-      "id": "saves",
-      "label": "Save states",
-      "help": "Your F5 in-game save state slots.",
-      "open": "{install}/states"
-    }
-  ]
+  "settings": {
+    "resolution": "auto",
+    "res_scale": 2,
+    "texture_filter": "upscaled_2x",
+    "fullscreen": false,
+    "aspect_mode": "4:3",
+    "controller_type": "auto",
+    "rumble": false
+  }
 }
