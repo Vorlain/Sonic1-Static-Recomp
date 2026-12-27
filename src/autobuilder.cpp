@@ -78,7 +78,7 @@ int WINAPI WinMain(HINSTANCE, HINSTANCE, LPSTR, int) {
     }
 
     if (fs::exists(root / "CMakeLists.txt") && fs::exists(root / "build")) {
-        int rc = run_silent_cmd("cmd.exe /c cmake --build \"" + (root / "build").string() + "\" -j", root.string());
+        int rc = run_silent_cmd("cmake --build \"" + (root / "build").string() + "\" -j", root.string());
         if (rc == 0) {
             MessageBoxA(nullptr, "Build succeeded and ROM is verified!", "Sonic 1 Recomp - Auto-Builder", MB_OK | MB_ICONINFORMATION);
             return 0;

@@ -119,7 +119,7 @@ L_000370:;
     ctx.a[7] -= 4u; bus.write32(ctx.a[7], 0x000382u); rt.call(0x0011B6u); // 0x00037E: BSR
     ctx.pc = 0x000382u; m68k::step_one(ctx, bus, &rt); // op=0x11FC
 L_000388:;
-    rt.call(0x000388u); return;
+    ctx.pc = 0x000388u; m68k::step_one(ctx, bus, &rt); // op=0x1038
     ctx.pc = 0x00038Cu; m68k::step_one(ctx, bus, &rt); // op=0x0240
     ctx.pc = 0x000390u; m68k::step_one(ctx, bus, &rt);  // 0x000390: jump table
     if ((++_spin & 0x3FFFu) == 0u) { rt.step_frame(); if (rt.quit_requested()) return; } goto L_000388; // 0x000394: BRA

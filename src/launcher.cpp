@@ -321,7 +321,7 @@ int main(int argc, char** argv) {
             int rc = -1;
 #ifdef _WIN32
             if (std::filesystem::exists(root_dir + "CMakeLists.txt")) {
-                std::string cmd = "cmd.exe /c cmake --build \"" + root_dir + "build\" -j";
+                std::string cmd = "cmake --build \"" + root_dir + "build\" -j";
                 std::vector<char> cbuf(cmd.begin(), cmd.end()); cbuf.push_back('\0');
                 STARTUPINFOA si{}; si.cb = sizeof(si); PROCESS_INFORMATION pi{};
                 if (CreateProcessA(nullptr, cbuf.data(), nullptr, nullptr, FALSE, CREATE_NO_WINDOW, nullptr, root_dir.c_str(), &si, &pi)) {
