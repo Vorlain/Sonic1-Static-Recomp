@@ -5,13 +5,14 @@
   "inputs": [
     {
       "id": "rom",
-      "label": "Your copy of Sonic the Hedgehog (1991) for Sega Genesis / Mega Drive (.bin, .md, or .gen).",
+      "label": "Your copy of Sonic the Hedgehog (1991) for Sega Genesis / Mega Drive (REV00, 512 KB .bin, .md, or .gen).",
       "formats": [{ "type": "file", "extensions": ["bin", "md", "gen"] }],
-      "dest": "{install}/rom/sonic1.bin"
+      "into": "rom/sonic1.bin"
     }
   ],
   "start": {
     "program": ["Sonic1_Recomp.exe"],
+    "opens": "game",
     "args": []
   },
   "saves": ["{install}/states"],
